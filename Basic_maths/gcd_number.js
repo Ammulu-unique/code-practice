@@ -1,4 +1,4 @@
-// GCD of two numbers
+  // GCD of two numbers
 function gcd_number(a,b){
     let gcd=1;
     for(let i=1;i<=Math.min(a,b);i++){
