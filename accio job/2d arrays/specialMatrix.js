@@ -7,7 +7,7 @@ function specialMatrix(matrix){
     let n=matrix.length;
     for(let i=0;i<n;i++){
         for(let j=0;j<n;j++){
-            if(i===j){
+            if(i===j || j===n-i-1){
                 if(matrix[i][j]===0){
                     return false;
                 }
@@ -28,3 +28,5 @@ let matrix=[
 ]
 console.log(specialMatrix(matrix));
 
+//Time complexity=> O(n^2);
+//space complexity=> O(1);
